@@ -9,6 +9,7 @@ export type BlogIndexEntry = {
 };
 
 export const BLOG_INDEX: BlogIndexEntry[] = [
+  { slug: '2026-12-28-yearend-cold-warm-one-bowl-best-5', date: '2026-12-28' },
   { slug: '2026-12-27-kimjang-season-jipbap-best-6', date: '2026-12-27' },
   { slug: '2026-12-26-new-year-first-meal-best-6', date: '2026-12-26' },
   { slug: '2026-12-25-christmas-warm-one-bowl-best-5', date: '2026-12-25' },
